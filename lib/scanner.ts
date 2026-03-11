@@ -178,7 +178,7 @@ const RULES: ScanRule[] = [
       "Remove service account files from source. Use environment variables or secret stores.",
     confidence: "medium",
     pattern:
-      /"type"\s*:\s*"service_account".*?"private_key_id"\s*:/gs,
+      /"type"\s*:\s*"service_account"[\s\S]*?"private_key_id"\s*:/g,
   },
   {
     id: "slack-token",
